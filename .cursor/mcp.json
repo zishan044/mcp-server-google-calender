@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "google-calendar": {
+      "type": "stdio",
+      "command": "/home/felix/go/mcp-server/bin/server",
+      "env": {
+        "GOOGLE_CREDENTIALS_FILE": "${workspaceFolder}/credentials.json",
+        "GOOGLE_TOKEN_FILE": "${workspaceFolder}/token.json",
+        "GOOGLE_CALENDAR_ID": "primary",
+        "GOOGLE_REDIRECT_URL": "http://localhost"
+      },
+      "envFile": "${workspaceFolder}/.env"
+    }
+  }
+}
